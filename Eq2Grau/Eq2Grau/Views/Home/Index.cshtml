@@ -1,8 +1,24 @@
-﻿@{
+﻿
+@{
     ViewData["Title"] = "Home Page";
 }
 
 <div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+    <h1 class="display-4">Equação de 2ºGrau</h1>
+    <img src="https://www.casadasciencias.org/storage/app/uploads/public/5e0/df9/6ae/5e0df96ae8108558117106.png" 
+         alt="Imagem com a fórmula resolvente" 
+         width="800"
+    />
 </div>
+
+<form>
+    <p>Pârametros da equação de 2ºGrau:</p>
+    <p>
+        A: <input type = "text" name = "A"/><br />
+        B: <input type = "text" name = "B"/><br />
+        C: <input type = "text" name = "C"/><br />
+    </p>
+    <input type="submit" value = "Calculator"></input>
+</form>
+
+<input type = "text" id = "A" name = "A"></input>
